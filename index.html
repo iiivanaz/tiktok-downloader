@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TikTok Save by Ivan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">TikTok Save <span>by Ivan</span></div>
+    <div class="lang-switch">
+      <button data-lang="id" class="active">ID</button>
+      <button data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <nav class="tabs">
+      <button data-tab="downloader" class="tab-btn active" data-text="nav_downloader">Downloader</button>
+      <button data-tab="howto" class="tab-btn" data-text="nav_howto">Cara Penggunaan</button>
+      <button data-tab="about" class="tab-btn" data-text="nav_about">Tentang</button>
+    </nav>
+
+    <section id="downloader" class="tab-content active">
+      <div class="container">
+        <h1 data-text="title">TikTok Save by Ivan</h1>
+        <p class="sub" data-text="subtitle">Tanpa watermark • Cepat • Gratis</p>
+        <input id="input-url" type="text" data-placeholder="input_placeholder" placeholder="Tempel tautan TikTok di sini...">
+        <button id="download-btn" data-text="download_btn">Unduh Video</button>
+        <p id="status"></p>
+      </div>
+    </section>
+
+    <section id="howto" class="tab-content">
+      <div class="container">
+        <h2 data-text="howto_title">Cara Penggunaan</h2>
+        <ol>
+          <li data-text="howto_1">Buka aplikasi TikTok → pilih video → tombol Bagikan → Salin Tautan.</li>
+          <li data-text="howto_2">Kembali ke halaman ini, tempel tautan pada kolom input.</li>
+          <li data-text="howto_3">Klik “Unduh Video” dan tunggu proses selesai.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="about" class="tab-content">
+      <div class="container">
+        <h2 data-text="about_title">Tentang</h2>
+        <p data-text="about_desc">
+          TikTok Save by Ivan adalah tools ringan untuk mengunduh video TikTok tanpa watermark.
+          Dibuat oleh Ivan sebagai proyek open-source, tidak perlu instalasi aplikasi.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
